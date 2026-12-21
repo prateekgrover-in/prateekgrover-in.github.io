@@ -1,6 +1,7 @@
 ---
-title: "BITS Pilani — B.E. (Hons.) Electrical & Electronics Engineering"
+title: "BITS Pilani, B.E. (Hons.) Electrical & Electronics Engineering"
 date: 2018-08-01
+aliases: ["/work/bits/"]
 _build:
   list: never
 features: ["-toc"]
@@ -24,7 +25,7 @@ features: ["-toc"]
 .detail-section h3 { font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.1em; color: #bbb; margin: 0 0 1.2rem 0; padding-bottom: 0.5rem; border-bottom: 1px dashed #ebebeb; }
 .bullet-list { list-style: none; padding: 0; margin: 0; }
 .bullet-list li { padding: 0.35rem 0 0.35rem 1.2em; position: relative; font-size: 0.93em; line-height: 1.6; color: #333; }
-.bullet-list li::before { content: "—"; position: absolute; left: 0; color: #aaa; }
+.bullet-list li::before { content: "•"; position: absolute; left: 0; color: #aaa; }
 .tech-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .tech-chip { font-size: 0.8em; padding: 0.2rem 0.65rem; border-radius: 3px; background: #232323; color: #fff; font-family: monospace; }
 .back-link { font-size: 0.85em; color: #7e7e7e; text-decoration: none; display: inline-block; margin-bottom: 1.5rem; }
@@ -33,40 +34,9 @@ features: ["-toc"]
 .course-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1.5rem; margin-top: 0.5rem; }
 @media (max-width: 600px) { .course-grid { grid-template-columns: 1fr; } }
 .course-item { font-size: 0.9em; color: #333; padding: 0.25rem 0; border-bottom: 1px solid #f0f0f0; }
-/* ── Dark mode ── */
-body.bits-dark { background: #111 !important; color: #d0d0d0 !important; }
-body.bits-dark .article, body.bits-dark main, body.bits-dark .container { background: #111 !important; }
-body.bits-dark .single main { background: #111 !important; box-shadow: none !important; }
-body.bits-dark .single .appendix { background: #111 !important; box-shadow: none !important; }
-body.bits-dark .menu { background: #111 !important; box-shadow: none !important; }
-body.bits-dark .menu a, body.bits-dark .menu li a { color: #888 !important; background: #111 !important; }
-body.bits-dark footer, body.bits-dark .footer { background: #111 !important; border-color: #222 !important; }
-body.bits-dark .footer a, body.bits-dark footer a { color: #666 !important; background: #111 !important; }
-body.bits-dark .footer *, body.bits-dark footer * { color: #666 !important; }
-body.bits-dark .article-meta { background: #111 !important; }
-body.bits-dark .detail-org { color: #f0f0f0 !important; }
-body.bits-dark .detail-sub { color: #888 !important; }
-body.bits-dark .detail-role { color: #bbb !important; }
-body.bits-dark .detail-duration { color: #666 !important; }
-body.bits-dark .detail-tag { color: #bbb !important; border-color: #555 !important; }
-body.bits-dark .detail-section h3 { color: #555 !important; border-bottom-color: #2a2a2a !important; }
-body.bits-dark .bullet-list li { color: #c0c0c0 !important; }
-body.bits-dark .bullet-list li::before { color: #555 !important; }
-body.bits-dark .tech-chip { background: #2a2a2a !important; color: #d0d0d0 !important; }
-body.bits-dark .back-link { color: #666 !important; }
-body.bits-dark .back-link:hover { color: #ccc !important; }
-body.bits-dark .note-box { background: #1a1a1a !important; border-left-color: #555 !important; color: #aaa !important; }
-body.bits-dark h1, body.bits-dark h2, body.bits-dark h3, body.bits-dark h4 { color: #e0e0e0 !important; }
-body.bits-dark a { color: #aaa !important; }
-body.bits-dark hr { border-color: #2a2a2a !important; }
-body.bits-dark .detail-header-right img { background: #fff !important; }
-#bits-page-toggle { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 1000; padding: 0.35rem 0.8rem; font-size: 0.78em; font-family: inherit; border-radius: 4px; cursor: pointer; letter-spacing: 0.04em; border: 1px solid rgba(0,0,0,0.18); background: rgba(255,255,255,0.9); color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.12); backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s, border-color 0.2s; }
-body.bits-dark #bits-page-toggle { background: rgba(30,30,30,0.92) !important; color: #ccc !important; border-color: rgba(255,255,255,0.15) !important; }
 </style>
 
-<script>if(localStorage.getItem('site-dark-mode')==='1')document.body.classList.add('bits-dark');</script>
-<button id="bits-page-toggle" onclick="bitsTogglePage()">dark</button>
-<a class="back-link" href="/work/">← Back to work</a>
+<a class="back-link" href="/#education">← Back</a>
 
 <div class="detail-header">
   <div class="detail-header-inner">
@@ -81,7 +51,6 @@ body.bits-dark #bits-page-toggle { background: rgba(30,30,30,0.92) !important; c
     </div>
   </div>
 </div>
-
 
 <div class="detail-graphic" id="bits-graphic">
 <svg viewBox="0 0 800 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
@@ -200,11 +169,13 @@ body.bits-dark #bits-page-toggle { background: rgba(30,30,30,0.92) !important; c
 
 <div class="detail-section">
 <h3>About</h3>
-BITS Pilani is one of India's foremost institutes of technology, with a rigorous curriculum and a practice-school programme that places students in industry and research environments. The Electrical and Electronics degree is where the signal-processing side of my background comes from — signals and systems, digital communication, digital image processing, most of it with a good deal of MATLAB — and it turned out to be a useful route into computer vision. Segmentation, filtering, and frequency-domain reasoning were all familiar before I met them again in a deep learning context.
+<a href="https://www.bits-pilani.ac.in/">Birla Institute of Technology and Science, Pilani</a> is a private university in Rajasthan, India.
+<br><br>
+The programme gave me my grounding in signal processing, through signals and systems, digital communication, and digital image processing, much of it in MATLAB. This proved a direct route into computer vision: segmentation, filtering, and frequency-domain reasoning were already familiar when I encountered them again in deep learning.
 </div>
 
 <div class="note-box">
-Thesis: Cross-registered with my UCF CRCV research internship, <em>Towards an end-to-end solution for object segmentation and tracking in biomedical imaging.</em>
+Bachelor's thesis: <em>Towards an end-to-end solution for object segmentation and tracking in biomedical imaging</em>, cross-registered with my research internship at the University of Central Florida.
 </div>
 
 <div class="detail-section">
@@ -217,7 +188,7 @@ Thesis: Cross-registered with my UCF CRCV research internship, <em>Towards an en
   <div class="course-item">Data Structures &amp; Algorithms</div>
   <div class="course-item">Object Oriented Programming</div>
   <div class="course-item">Operating Systems</div>
-  <div class="course-item">Microelectronics</div>
+  <div class="course-item">Microelectronic Circuits</div>
   <div class="course-item">General Biology</div>
 </div>
 </div>
@@ -225,8 +196,8 @@ Thesis: Cross-registered with my UCF CRCV research internship, <em>Towards an en
 <div class="detail-section">
 <h3>Research &amp; Work during degree</h3>
 <ul class="bullet-list">
-  <li><a href="/work/ucf/">University of Central Florida (CRCV) — Research Intern</a> (Dec 2021 – May 2022) and <a href="/work/flatiron/">Flatiron Institute — Summer Research Associate</a> (May–Jul 2022): one continuous project on segmentation and tracking in embryo microscopy, which became my thesis and a co-authored paper in <em>Development</em>.</li>
-  <li><a href="/work/walmart/">Walmart Global Technology — Software Engineering Intern</a> (May–Jul 2021): benchmarking and rerouting bin-packing algorithms for distribution centres.</li>
+  <li>Completed my bachelor's thesis on segmentation and tracking in embryo microscopy as a Research Intern at the <a href="/work/ucf/">University of Central Florida's Center for Research in Computer Vision</a> (Dec 2021 – May 2022) and a Summer Research Associate at the <a href="/work/flatiron/">Flatiron Institute</a> (May–Jul 2022), resulting in a co-authored paper in <em>Development</em>.</li>
+  <li>Joined <a href="/work/walmart/">Walmart Global Tech. India</a> as a Software Engineering Intern (May–Jul 2021), benchmarking bin-packing algorithms for distribution centres.</li>
 </ul>
 </div>
 
@@ -244,28 +215,3 @@ Thesis: Cross-registered with my UCF CRCV research internship, <em>Towards an en
   <span class="tech-chip">Algorithms</span>
 </div>
 </div>
-<script>
-(function(){
-  var isDark=localStorage.getItem('site-dark-mode')==='1';
-  var TO_DARK={stops:{'#fef9f0':'#1a0f0a','#ffffff':'#0d0705'},fills:{'#fef3e2':'#1a0f0a','#6b7280':'#a8a29e','#44403c':'#78716c','#1c1917':'#57534e'},strokes:{'#e0c090':'#2a1a0a'}};
-  var TO_LIGHT={stops:{'#1a0f0a':'#fef9f0','#0d0705':'#ffffff'},fills:{'#1a0f0a':'#fef3e2','#a8a29e':'#6b7280','#78716c':'#44403c','#57534e':'#1c1917'},strokes:{'#2a1a0a':'#e0c090'}};
-  function applyTheme(map){
-    var svg=document.querySelector('#bits-graphic svg');
-    if(!svg)return;
-    svg.querySelectorAll('stop').forEach(function(el){var c=el.getAttribute('stop-color');if(map.stops[c])el.setAttribute('stop-color',map.stops[c]);});
-    svg.querySelectorAll('[fill]').forEach(function(el){var f=el.getAttribute('fill');if(map.fills[f])el.setAttribute('fill',map.fills[f]);});
-    svg.querySelectorAll('[stroke]').forEach(function(el){var s=el.getAttribute('stroke');if(map.strokes[s])el.setAttribute('stroke',map.strokes[s]);});
-  }
-  if(isDark)applyTheme(TO_DARK);
-  var btn=document.getElementById('bits-page-toggle');
-  if(btn)btn.textContent=isDark?'light':'dark';
-  window.bitsTogglePage=function(){
-    isDark=!isDark;
-    localStorage.setItem('site-dark-mode',isDark?'1':'0');
-    document.body.classList.toggle('bits-dark',isDark);
-    applyTheme(isDark?TO_DARK:TO_LIGHT);
-    var btn=document.getElementById('bits-page-toggle');
-    if(btn)btn.textContent=isDark?'light':'dark';
-  };
-})();
-</script>

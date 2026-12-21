@@ -1,5 +1,5 @@
 ---
-title: "Nokia Bell Labs — Software Engineering Intern"
+title: "Nokia Bell Labs, Software Engineering Intern"
 date: 2024-07-01
 _build:
   list: never
@@ -22,46 +22,16 @@ features: ["-toc"]
 .detail-section h3 { font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.1em; color: #bbb; margin: 0 0 1.2rem 0; padding-bottom: 0.5rem; border-bottom: 1px dashed #ebebeb; }
 .bullet-list { list-style: none; padding: 0; margin: 0; }
 .bullet-list li { padding: 0.35rem 0 0.35rem 1.2em; position: relative; font-size: 0.93em; line-height: 1.6; color: #333; }
-.bullet-list li::before { content: "—"; position: absolute; left: 0; color: #aaa; }
+.bullet-list li::before { content: "•"; position: absolute; left: 0; color: #aaa; }
 .tech-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .tech-chip { font-size: 0.8em; padding: 0.2rem 0.65rem; border-radius: 3px; background: #232323; color: #fff; font-family: monospace; }
 .back-link { font-size: 0.85em; color: #7e7e7e; text-decoration: none; display: inline-block; margin-bottom: 1.5rem; }
 .back-link:hover { color: #232323; }
 .detail-graphic { margin: 0 0 1.5rem; border-radius: 6px; overflow: hidden; height: 200px; position: relative; }
 .detail-graphic svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-/* ── Dark mode ── */
-body.nokia-dark { background: #111 !important; color: #d0d0d0 !important; }
-body.nokia-dark .article, body.nokia-dark main, body.nokia-dark .container { background: #111 !important; }
-body.nokia-dark .single main { background: #111 !important; box-shadow: none !important; }
-body.nokia-dark .single .appendix { background: #111 !important; box-shadow: none !important; }
-body.nokia-dark .menu { background: #111 !important; box-shadow: none !important; }
-body.nokia-dark .menu a, body.nokia-dark .menu li a { color: #888 !important; background: #111 !important; }
-body.nokia-dark footer, body.nokia-dark .footer { background: #111 !important; border-color: #222 !important; }
-body.nokia-dark .footer a, body.nokia-dark footer a { color: #666 !important; background: #111 !important; }
-body.nokia-dark .footer *, body.nokia-dark footer * { color: #666 !important; }
-body.nokia-dark .article-meta { background: #111 !important; }
-body.nokia-dark .detail-org { color: #f0f0f0 !important; }
-body.nokia-dark .detail-sub { color: #888 !important; }
-body.nokia-dark .detail-role { color: #bbb !important; }
-body.nokia-dark .detail-duration { color: #666 !important; }
-body.nokia-dark .detail-tag { color: #bbb !important; border-color: #555 !important; }
-body.nokia-dark .detail-section h3 { color: #555 !important; border-bottom-color: #2a2a2a !important; }
-body.nokia-dark .bullet-list li { color: #c0c0c0 !important; }
-body.nokia-dark .bullet-list li::before { color: #555 !important; }
-body.nokia-dark .tech-chip { background: #2a2a2a !important; color: #d0d0d0 !important; }
-body.nokia-dark .back-link { color: #666 !important; }
-body.nokia-dark .back-link:hover { color: #ccc !important; }
-body.nokia-dark .note-box { background: #1a1a1a !important; border-left-color: #555 !important; color: #aaa !important; }
-body.nokia-dark h1, body.nokia-dark h2, body.nokia-dark h3, body.nokia-dark h4 { color: #e0e0e0 !important; }
-body.nokia-dark a { color: #aaa !important; }
-body.nokia-dark hr { border-color: #2a2a2a !important; }
-#nokia-page-toggle { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 1000; padding: 0.35rem 0.8rem; font-size: 0.78em; font-family: inherit; border-radius: 4px; cursor: pointer; letter-spacing: 0.04em; border: 1px solid rgba(0,0,0,0.18); background: rgba(255,255,255,0.9); color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.12); backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s, border-color 0.2s; }
-body.nokia-dark #nokia-page-toggle { background: rgba(30,30,30,0.92) !important; color: #ccc !important; border-color: rgba(255,255,255,0.15) !important; }
 </style>
 
-<script>if(localStorage.getItem('site-dark-mode')==='1')document.body.classList.add('nokia-dark');</script>
-<button id="nokia-page-toggle" onclick="nokiaTogglePage()">dark</button>
-<a class="back-link" href="/work/">← Back to work</a>
+<a class="back-link" href="/#experience">← Back</a>
 
 <div class="detail-header">
   <div class="detail-header-inner">
@@ -210,26 +180,26 @@ body.nokia-dark #nokia-page-toggle { background: rgba(30,30,30,0.92) !important;
 
 <div class="detail-section">
 <h3>Context</h3>
-Within Nokia's Network Infrastructure division, teams manage large fleets of Optical Network Units — the hardware endpoints of fibre broadband networks. Two problems sat behind the work. Fleets are large enough that responding to faults by hand does not scale, so the question is how a system can decide for itself what corrective action a unit needs. And the physical topology connecting those units is often not documented reliably, which makes diagnosis harder: you cannot tell whether ten units failed independently or whether one upstream component took them all down.
+Within Nokia's Network Infrastructure division, teams manage large fleets of Optical Network Units, the hardware endpoints of fibre broadband networks. Two problems motivated the work. First, fleets are large enough that responding to faults manually does not scale, which raises the question of how a system can determine for itself what corrective action a unit requires. Second, the physical topology connecting these units is often not reliably documented, which complicates diagnosis: it is not possible to tell whether ten units failed independently or whether a single upstream component caused all of them to fail.
 </div>
 
 <div class="detail-section">
-<h3>What I did</h3>
+<h3>Contributions</h3>
 <ul class="bullet-list">
-  <li>Built an intent-driven microservices system in Python: rather than scripting responses to individual faults, the system evaluated live telemetry against declarative statements of how a unit ought to behave, and dispatched corrective actions where observed state diverged.</li>
+  <li>Built an intent-driven microservices system in Python: rather than scripting responses to individual faults, the system evaluated live telemetry against declarative statements of how a unit should behave, and dispatched corrective actions where the observed state diverged.</li>
   <li>Polled unit telemetry through REST APIs and decoupled ingestion from action execution using pub/sub messaging, so that analysis and remediation could scale and fail independently.</li>
-  <li>Inferred undocumented network topology from connectivity data alone — modelling each unit's behaviour over time as a vector and applying hierarchical clustering, on the premise that units sharing an upstream component fail and recover together. Validated on synthetic fleets of over a hundred units.</li>
+  <li>Inferred undocumented network topology from connectivity data alone by modelling each unit's behaviour over time as a vector and applying hierarchical clustering, on the premise that units sharing an upstream component fail and recover together, and validated the approach on synthetic fleets of more than one hundred units.</li>
   <li>Explored predictive approaches for identifying fault relationships between upstream multiplexer components in complex topologies.</li>
 </ul>
 </div>
 
 <div class="detail-section">
-<h3>What I took from it</h3>
-The topology work rested on a small assumption that turned out to carry a lot: units connected to the same upstream hardware share a failure signature over time. Nothing about that requires knowing the network — the correlation structure in the telemetry is already a description of the topology, if you read it as one. Much the same idea as tracking, where identity is recovered not from any single frame but from how observations move together.
+<h3>Reflections</h3>
+The topology work rested on a simple assumption that proved to carry considerable weight: units connected to the same upstream hardware share a failure signature over time. This requires no prior knowledge of the network, because the correlation structure in the telemetry already describes the topology when it is interpreted as such. The same idea underlies tracking, where identity is recovered not from any single frame but from how observations move together.
 </div>
 
 <div class="detail-section">
-<h3>Tech stack</h3>
+<h3>Technologies</h3>
 <div class="tech-chips">
   <span class="tech-chip">Python</span>
   <span class="tech-chip">Flask</span>
@@ -242,30 +212,3 @@ The topology work rested on a small assumption that turned out to carry a lot: u
 </div>
 </div>
 
-<script>
-(function(){
-  var isDark=localStorage.getItem('site-dark-mode')==='1';
-  var TO_DARK={stops:{'#f5f0ff':'#1a0a2e','#ffffff':'#0a0518'},fills:{'#f0ebff':'#120a20','#ece5ff':'#1e1033','#374151':'#94a3b8','#c0ccda':'#334155'},strokes:{'#c8b8e8':'#2d1b4e','#b8a8d8':'#3b1d6e'}};
-  var TO_LIGHT={stops:{'#1a0a2e':'#f5f0ff','#0a0518':'#ffffff'},fills:{'#120a20':'#f0ebff','#1e1033':'#ece5ff','#94a3b8':'#374151','#334155':'#c0ccda'},strokes:{'#2d1b4e':'#c8b8e8','#3b1d6e':'#b8a8d8'}};
-  function applyTheme(map){
-    var svg=document.querySelector('#nokia-graphic svg');
-    if(!svg)return;
-    svg.querySelectorAll('stop').forEach(function(el){var c=el.getAttribute('stop-color');if(map.stops[c])el.setAttribute('stop-color',map.stops[c]);});
-    svg.querySelectorAll('[fill]').forEach(function(el){var f=el.getAttribute('fill');if(map.fills[f])el.setAttribute('fill',map.fills[f]);});
-    svg.querySelectorAll('[stroke]').forEach(function(el){var s=el.getAttribute('stroke');if(map.strokes[s])el.setAttribute('stroke',map.strokes[s]);});
-  }
-  function swapLogo(dark){var l=document.querySelector('.detail-header-right img');if(l)l.src=dark?'/nokia_bell_dark.png':'/nokia_bell.png';}
-  if(isDark){applyTheme(TO_DARK);swapLogo(true);}
-  var btn=document.getElementById('nokia-page-toggle');
-  if(btn)btn.textContent=isDark?'light':'dark';
-  window.nokiaTogglePage=function(){
-    isDark=!isDark;
-    localStorage.setItem('site-dark-mode',isDark?'1':'0');
-    document.body.classList.toggle('nokia-dark',isDark);
-    applyTheme(isDark?TO_DARK:TO_LIGHT);
-    swapLogo(isDark);
-    var btn=document.getElementById('nokia-page-toggle');
-    if(btn)btn.textContent=isDark?'light':'dark';
-  };
-})();
-</script>

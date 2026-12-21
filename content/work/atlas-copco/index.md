@@ -1,5 +1,5 @@
 ---
-title: "Atlas Copco Group — Platform & DevOps Engineer"
+title: "Atlas Copco Group, Platform & DevOps Engineer"
 date: 2025-10-01
 _build:
   list: never
@@ -22,46 +22,16 @@ features: ["-toc"]
 .detail-section h3 { font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.1em; color: #bbb; margin: 0 0 1.2rem 0; padding-bottom: 0.5rem; border-bottom: 1px dashed #ebebeb; }
 .bullet-list { list-style: none; padding: 0; margin: 0; }
 .bullet-list li { padding: 0.35rem 0 0.35rem 1.2em; position: relative; font-size: 0.93em; line-height: 1.6; color: #333; }
-.bullet-list li::before { content: "—"; position: absolute; left: 0; color: #aaa; }
+.bullet-list li::before { content: "•"; position: absolute; left: 0; color: #aaa; }
 .tech-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .tech-chip { font-size: 0.8em; padding: 0.2rem 0.65rem; border-radius: 3px; background: #232323; color: #fff; font-family: monospace; }
 .back-link { font-size: 0.85em; color: #7e7e7e; text-decoration: none; display: inline-block; margin-bottom: 1.5rem; }
 .back-link:hover { color: #232323; }
 .detail-graphic { margin: 0 0 1.5rem; border-radius: 6px; overflow: hidden; height: 200px; position: relative; }
 .detail-graphic svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-/* ── Dark mode ── */
-body.ac-dark { background: #111 !important; color: #d0d0d0 !important; }
-body.ac-dark .article, body.ac-dark main, body.ac-dark .container { background: #111 !important; }
-body.ac-dark .single main { background: #111 !important; box-shadow: none !important; }
-body.ac-dark .single .appendix { background: #111 !important; box-shadow: none !important; }
-body.ac-dark .menu { background: #111 !important; box-shadow: none !important; }
-body.ac-dark .menu a, body.ac-dark .menu li a { color: #888 !important; background: #111 !important; }
-body.ac-dark footer, body.ac-dark .footer { background: #111 !important; border-color: #222 !important; }
-body.ac-dark .footer a, body.ac-dark footer a { color: #666 !important; background: #111 !important; }
-body.ac-dark .footer *, body.ac-dark footer * { color: #666 !important; }
-body.ac-dark .article-meta { background: #111 !important; }
-body.ac-dark .detail-org { color: #f0f0f0 !important; }
-body.ac-dark .detail-sub { color: #888 !important; }
-body.ac-dark .detail-role { color: #bbb !important; }
-body.ac-dark .detail-duration { color: #666 !important; }
-body.ac-dark .detail-tag { color: #bbb !important; border-color: #555 !important; }
-body.ac-dark .detail-section h3 { color: #555 !important; border-bottom-color: #2a2a2a !important; }
-body.ac-dark .bullet-list li { color: #c0c0c0 !important; }
-body.ac-dark .bullet-list li::before { color: #555 !important; }
-body.ac-dark .tech-chip { background: #2a2a2a !important; color: #d0d0d0 !important; }
-body.ac-dark .back-link { color: #666 !important; }
-body.ac-dark .back-link:hover { color: #ccc !important; }
-body.ac-dark .note-box { background: #1a1a1a !important; border-left-color: #555 !important; color: #aaa !important; }
-body.ac-dark h1, body.ac-dark h2, body.ac-dark h3, body.ac-dark h4 { color: #e0e0e0 !important; }
-body.ac-dark a { color: #aaa !important; }
-body.ac-dark hr { border-color: #2a2a2a !important; }
-#ac-page-toggle { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 1000; padding: 0.35rem 0.8rem; font-size: 0.78em; font-family: inherit; border-radius: 4px; cursor: pointer; letter-spacing: 0.04em; border: 1px solid rgba(0,0,0,0.18); background: rgba(255,255,255,0.9); color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.12); backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s, border-color 0.2s; }
-body.ac-dark #ac-page-toggle { background: rgba(30,30,30,0.92) !important; color: #ccc !important; border-color: rgba(255,255,255,0.15) !important; }
 </style>
 
-<script>if(localStorage.getItem('site-dark-mode')==='1')document.body.classList.add('ac-dark');</script>
-<button id="ac-page-toggle" onclick="acTogglePage()">dark</button>
-<a class="back-link" href="/work/">← Back to work</a>
+<a class="back-link" href="/#experience">← Back</a>
 
 <div class="detail-header">
   <div class="detail-header-inner">
@@ -69,7 +39,7 @@ body.ac-dark #ac-page-toggle { background: rgba(30,30,30,0.92) !important; color
       <div class="detail-org">Atlas Copco Group</div>
       <!-- <div class="detail-sub">Industrial IoT · Contract, Part-time</div> -->
       <div class="detail-role">Platform &amp; DevOps Engineer</div>
-      <div class="detail-duration">Oct 2025 – Present &nbsp;·&nbsp; Antwerp, Belgium</div>
+      <div class="detail-duration">Oct 2025 – Sep 2026 &nbsp;·&nbsp; Antwerp, Belgium</div>
     </div>
     <div class="detail-header-right">
       <img src="/atlas_copco.png" alt="Atlas Copco">
@@ -230,22 +200,22 @@ body.ac-dark #ac-page-toggle { background: rgba(30,30,30,0.92) !important; color
 
 <div class="detail-section">
 <h3>Role</h3>
-Cloud observability, infrastructure, and platform tooling for a distributed Industrial IoT environment serving six cross-functional sub-teams — spanning both the global and Chinese Azure tenants, which run as separate clouds and have to be instrumented separately.
+The role covered cloud observability, infrastructure, and platform tooling for a distributed Industrial IoT environment that serves six cross-functional sub-teams and spans both the global and Chinese Azure tenants, which operate as separate clouds and must be instrumented separately.
 </div>
 
 <div class="detail-section">
-<h3>What I did</h3>
+<h3>Contributions</h3>
 <ul class="bullet-list">
-  <li>Built observability across six IoT sub-teams — New Relic dashboards, NRQL alerting pipelines, deployment markers, and ingestion alerts for error triage, third-party API failures, and per-resource metrics — all provisioned through Terraform.</li>
-  <li>Wrote Azure Function Apps in Python to collect and push custom metrics from both the global and Chinese tenants into New Relic, extending a single observability picture across two clouds that do not talk to each other.</li>
-  <li>Migrated UltraDNS management to Terraform, removing manual steps from the release process, and consolidated cross-team cost reporting across 60+ resource groups so business units could see their own spend.</li>
-  <li>Took a Kubernetes migration from proof of concept into development: set up the clusters and a GitOps delivery pipeline on ArgoCD, Helm, Kargo, and Azure DevOps, with multi-environment promotion and approval gates.</li>
-  <li>Deployed databases and services onto those clusters — including ClickHouse across the global and China environments — with the supporting ACR mirrors, registry proxies, private networking, and subnets.</li>
+  <li>Built observability across six IoT sub-teams (New Relic dashboards, NRQL alerting pipelines, deployment markers, and ingestion alerts for error triage, third-party API failures, and per-resource metrics), all provisioned through Terraform.</li>
+  <li>Wrote Azure Function Apps in Python to collect and push custom metrics from both the global and Chinese tenants into New Relic, extending a single observability view across two clouds that are not interconnected.</li>
+  <li>Migrated UltraDNS management to Terraform, removing manual steps from the release process, and consolidated cross-team cost reporting across more than 60 resource groups so that business units could track their own expenditure.</li>
+  <li>Carried a Kubernetes migration from proof of concept into development, setting up the clusters and a GitOps delivery pipeline on ArgoCD, Helm, Kargo, and Azure DevOps with multi-environment promotion and approval gates.</li>
+  <li>Deployed databases and services onto those clusters, including ClickHouse across the global and Chinese environments, with the supporting ACR mirrors, registry proxies, private networking, and subnets.</li>
 </ul>
 </div>
 
 <div class="detail-section">
-<h3>Tech stack</h3>
+<h3>Technologies</h3>
 <div class="tech-chips">
 <span class="tech-chip">Python</span>
   <span class="tech-chip">Terraform</span>
@@ -264,30 +234,3 @@ Cloud observability, infrastructure, and platform tooling for a distributed Indu
   <span class="tech-chip">SQL</span>
 </div>
 </div>
-<script>
-(function(){
-  var isDark=localStorage.getItem('site-dark-mode')==='1';
-  var TO_DARK={stops:{'#eef2ff':'#0f1729','#ffffff':'#050a14'},fills:{'#edf2ff':'#0a101e','#c8d8ee':'#334155','#4b5563':'#64748b','#374151':'#94a3b8'},strokes:{'#c0d0e8':'#1e293b','#b0c0d8':'#334155'}};
-  var TO_LIGHT={stops:{'#0f1729':'#eef2ff','#050a14':'#ffffff'},fills:{'#0a101e':'#edf2ff','#334155':'#c8d8ee','#64748b':'#4b5563','#94a3b8':'#374151'},strokes:{'#1e293b':'#c0d0e8','#334155':'#b0c0d8'}};
-  function applyTheme(map){
-    var svg=document.querySelector('#ac-graphic svg');
-    if(!svg)return;
-    svg.querySelectorAll('stop').forEach(function(el){var c=el.getAttribute('stop-color');if(map.stops[c])el.setAttribute('stop-color',map.stops[c]);});
-    svg.querySelectorAll('[fill]').forEach(function(el){var f=el.getAttribute('fill');if(map.fills[f])el.setAttribute('fill',map.fills[f]);});
-    svg.querySelectorAll('[stroke]').forEach(function(el){var s=el.getAttribute('stroke');if(map.strokes[s])el.setAttribute('stroke',map.strokes[s]);});
-  }
-  function swapLogo(dark){var l=document.querySelector('.detail-header-right img');if(l)l.src=dark?'/atlas_copco_dark.png':'/atlas_copco.png';}
-  if(isDark){applyTheme(TO_DARK);swapLogo(true);}
-  var btn=document.getElementById('ac-page-toggle');
-  if(btn)btn.textContent=isDark?'light':'dark';
-  window.acTogglePage=function(){
-    isDark=!isDark;
-    localStorage.setItem('site-dark-mode',isDark?'1':'0');
-    document.body.classList.toggle('ac-dark',isDark);
-    applyTheme(isDark?TO_DARK:TO_LIGHT);
-    swapLogo(isDark);
-    var btn=document.getElementById('ac-page-toggle');
-    if(btn)btn.textContent=isDark?'light':'dark';
-  };
-})();
-</script>

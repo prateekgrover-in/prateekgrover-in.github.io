@@ -1,5 +1,5 @@
 ---
-title: "imec — Machine Learning Research Intern"
+title: "imec, Machine Learning Research Intern"
 date: 2024-10-01
 _build:
   list: never
@@ -22,7 +22,7 @@ features: ["-toc"]
 .detail-section h3 { font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.1em; color: #bbb; margin: 0 0 1.2rem 0; padding-bottom: 0.5rem; border-bottom: 1px dashed #ebebeb; }
 .bullet-list { list-style: none; padding: 0; margin: 0; }
 .bullet-list li { padding: 0.35rem 0 0.35rem 1.2em; position: relative; font-size: 0.93em; line-height: 1.6; color: #333; }
-.bullet-list li::before { content: "—"; position: absolute; left: 0; color: #aaa; }
+.bullet-list li::before { content: "•"; position: absolute; left: 0; color: #aaa; }
 .tech-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .tech-chip { font-size: 0.8em; padding: 0.2rem 0.65rem; border-radius: 3px; background: #232323; color: #fff; font-family: monospace; }
 .back-link { font-size: 0.85em; color: #7e7e7e; text-decoration: none; display: inline-block; margin-bottom: 1.5rem; }
@@ -30,39 +30,9 @@ features: ["-toc"]
 .note-box { background: #f9f9f9; border-left: 3px solid #232323; padding: 0.8rem 1rem; font-size: 0.88em; color: #444; margin: 1.5rem 0; line-height: 1.6; }
 .detail-graphic { margin: 0 0 1.5rem; border-radius: 6px; overflow: hidden; height: 200px; position: relative; }
 .detail-graphic svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-/* ── Dark mode ── */
-body.imec-dark { background: #111 !important; color: #d0d0d0 !important; }
-body.imec-dark .article, body.imec-dark main, body.imec-dark .container { background: #111 !important; }
-body.imec-dark .single main { background: #111 !important; box-shadow: none !important; }
-body.imec-dark .single .appendix { background: #111 !important; box-shadow: none !important; }
-body.imec-dark .menu { background: #111 !important; box-shadow: none !important; }
-body.imec-dark .menu a, body.imec-dark .menu li a { color: #888 !important; background: #111 !important; }
-body.imec-dark footer, body.imec-dark .footer { background: #111 !important; border-color: #222 !important; }
-body.imec-dark .footer a, body.imec-dark footer a { color: #666 !important; background: #111 !important; }
-body.imec-dark .footer *, body.imec-dark footer * { color: #666 !important; }
-body.imec-dark .article-meta { background: #111 !important; }
-body.imec-dark .detail-org { color: #f0f0f0 !important; }
-body.imec-dark .detail-sub { color: #888 !important; }
-body.imec-dark .detail-role { color: #bbb !important; }
-body.imec-dark .detail-duration { color: #666 !important; }
-body.imec-dark .detail-tag { color: #bbb !important; border-color: #555 !important; }
-body.imec-dark .detail-section h3 { color: #555 !important; border-bottom-color: #2a2a2a !important; }
-body.imec-dark .bullet-list li { color: #c0c0c0 !important; }
-body.imec-dark .bullet-list li::before { color: #555 !important; }
-body.imec-dark .tech-chip { background: #2a2a2a !important; color: #d0d0d0 !important; }
-body.imec-dark .back-link { color: #666 !important; }
-body.imec-dark .back-link:hover { color: #ccc !important; }
-body.imec-dark .note-box { background: #1a1a1a !important; border-left-color: #555 !important; color: #aaa !important; }
-body.imec-dark h1, body.imec-dark h2, body.imec-dark h3, body.imec-dark h4 { color: #e0e0e0 !important; }
-body.imec-dark a { color: #aaa !important; }
-body.imec-dark hr { border-color: #2a2a2a !important; }
-#imec-page-toggle { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 1000; padding: 0.35rem 0.8rem; font-size: 0.78em; font-family: inherit; border-radius: 4px; cursor: pointer; letter-spacing: 0.04em; border: 1px solid rgba(0,0,0,0.18); background: rgba(255,255,255,0.9); color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.12); backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s, border-color 0.2s; }
-body.imec-dark #imec-page-toggle { background: rgba(30,30,30,0.92) !important; color: #ccc !important; border-color: rgba(255,255,255,0.15) !important; }
 </style>
 
-<script>if(localStorage.getItem('site-dark-mode')==='1')document.body.classList.add('imec-dark');</script>
-<button id="imec-page-toggle" onclick="imecTogglePage()">dark</button>
-<a class="back-link" href="/work/">← Back to work</a>
+<a class="back-link" href="/#experience">← Back</a>
 
 <div class="detail-header">
   <div class="detail-header-inner">
@@ -79,7 +49,7 @@ body.imec-dark #imec-page-toggle { background: rgba(30,30,30,0.92) !important; c
 </div>
 
 <div class="note-box">
-Cross-registered with my KU Leuven master's thesis, <em>A deep learning powered platform for multimodal analysis of cellular dynamics</em>.
+This work formed my master's thesis at KU Leuven, <em>A deep learning powered platform for multimodal analysis of cellular dynamics</em>.
 </div>
 
 <div class="detail-tags">
@@ -334,31 +304,31 @@ Cross-registered with my KU Leuven master's thesis, <em>A deep learning powered 
 
 <div class="detail-section">
 <h3>Context</h3>
-imec's Life Sciences department builds biosensor platforms, including the in-house Sparrow CMOS MEA system, which records electrical impedance from an array of electrodes beneath living cells while those same cells are imaged under a microscope. The appeal of pairing the two is that fluorescence imaging is phototoxic and slow to acquire, whereas impedance is continuous and leaves the cells alone. If the cheaper signal can carry part of the analysis, you image less and disturb the culture less. Two things stood in the way: no usable software existed to work with both modalities together, and the biologists who needed it did not write code.
+imec's Life Sciences department develops biosensor platforms, including the in-house Sparrow CMOS MEA system, which records electrical impedance from an array of electrodes beneath living cells while the same cells are imaged under a microscope. The motivation for pairing the two modalities is that fluorescence imaging is phototoxic and slow to acquire, whereas impedance measurement is continuous and does not perturb the cells. If the less costly signal can carry part of the analysis, less imaging is required and the culture is disturbed less. Two obstacles stood in the way: no usable software existed for working with both modalities together, and the biologists who needed it did not write code.
 </div>
 
 <div class="detail-section">
-<h3>What I did</h3>
+<h3>Contributions</h3>
 <ul class="bullet-list">
-  <li>Ran the wet-lab work to protocol — reviving cryopreserved cells, seeding and culturing on MEA chips, live-cell staining, and cell-cycle synchronisation by thymidine block — acquiring longitudinal fluorescence microscopy alongside simultaneous impedance recordings to build a labelled multimodal dataset from scratch across three morphologically distinct cell lines.</li>
+  <li>Carried out the wet-lab work according to protocol (reviving cryopreserved cells, seeding and culturing on MEA chips, live-cell staining, and cell-cycle synchronisation by thymidine block), acquiring longitudinal fluorescence microscopy alongside simultaneous impedance recordings to build a new labelled multimodal dataset across three morphologically distinct cell lines.</li>
   <li>Registered the two modalities onto a shared spatial coordinate frame, upsampling the coarse electrode grid and aligning it to the microscopy field so that impedance could be attributed per cell rather than per well.</li>
-  <li>Built preprocessing and analysis pipelines in scikit-image and SciPy, and integrated CellPose and StarDist into a Napari plugin so users could segment, correct, fine-tune, and retrain models on their own data without writing code.</li>
-  <li>Implemented an active-learning loop in which model uncertainty selected which images an expert should annotate next, concentrating scarce annotation effort where it changed the model most.</li>
-  <li>Added mask correction tools and cell-lineage linking across timepoints, so tracked identities and division events could be inspected and fixed by hand where the model was wrong.</li>
-  <li>Moved training off local machines, architecting a cloud pipeline with job queuing and remote GPU execution so that fine-tuning ran without anyone installing anything.</li>
-  <li>Deployed to a team of 20+ biologists and evaluated it properly: a requirements study up front, iterative usability testing with eight participants in pairs with fixes between rounds, and a NASA-TLX workload assessment of the final tool.</li>
+  <li>Built preprocessing and analysis pipelines in scikit-image and SciPy, and integrated CellPose and StarDist into a Napari plugin so that users could segment, correct, fine-tune, and retrain models on their own data without writing code.</li>
+  <li>Implemented an active-learning loop in which model uncertainty selected which images an expert should annotate next, concentrating scarce annotation effort where it had the greatest effect on the model.</li>
+  <li>Added mask correction tools and cell-lineage linking across timepoints, so that tracked identities and division events could be inspected and corrected manually where the model's output was incorrect.</li>
+  <li>Moved training from local machines to the cloud, designing a pipeline with job queuing and remote GPU execution so that fine-tuning required no local installation.</li>
+  <li>Deployed the tool to a team of more than 20 biologists and evaluated it systematically through a requirements study at the outset, iterative usability testing with eight participants working in pairs (with fixes between rounds), and a NASA-TLX workload assessment of the final version.</li>
 </ul>
 </div>
 
 <div class="detail-section">
-<h3>What I took from it</h3>
-Impedance tracked population-level change reliably, but its spatial resolution set a hard ceiling on how far it could substitute for imaging at single-cell level — the electrode grid is simply coarser than a cell. The interesting result was where that ceiling sat, not that the fusion worked.
+<h3>Reflections</h3>
+Impedance tracked population-level change reliably, but its spatial resolution imposed a hard limit on how far it could substitute for imaging at the single-cell level, since the electrode grid is coarser than a single cell. The more informative result was where that limit lay, rather than the fact that the fusion worked.
 <br><br>
-The usability work taught the other half. Domain scientists disengage the moment they are asked to reason about the machinery underneath — cloud, model architecture, hyperparameters — and they are already fluent in their own scripts, so the bar for switching is high. What made the tool usable was not exposing more control but exposing less: sensible defaults, presets, and guidance in context. Abstracting the complexity away was most of the design work.
+The usability work provided the other half of the lesson. Domain scientists disengage as soon as they are asked to reason about the underlying machinery (cloud infrastructure, model architecture, hyperparameters), and because they are already fluent in their own scripts, the threshold for adopting a new tool is high. The tool became usable not by exposing more control but by exposing less: sensible defaults, presets, and guidance in context. Abstracting this complexity away constituted most of the design work.
 </div>
 
 <div class="detail-section">
-<h3>Tech stack</h3>
+<h3>Technologies</h3>
 <div class="tech-chips">
   <span class="tech-chip">Python</span>
   <span class="tech-chip">PyTorch</span>
@@ -376,30 +346,3 @@ The usability work taught the other half. Domain scientists disengage the moment
   <span class="tech-chip">Google Drive API</span>
 </div>
 </div>
-<script>
-(function(){
-  var isDark=localStorage.getItem('site-dark-mode')==='1';
-  var TO_DARK={stops:{'#f0fdf8':'#0a1a12','#ffffff':'#040d08'},fills:{'#f0fdf8':'#0a1510','#d1fae5':'#064e3b','#a7f3d0':'#065f46'},strokes:{}};
-  var TO_LIGHT={stops:{'#0a1a12':'#f0fdf8','#040d08':'#ffffff'},fills:{'#0a1510':'#f0fdf8','#064e3b':'#d1fae5','#065f46':'#a7f3d0'},strokes:{}};
-  function applyTheme(map){
-    var svg=document.querySelector('#imec-graphic svg');
-    if(!svg)return;
-    svg.querySelectorAll('stop').forEach(function(el){var c=el.getAttribute('stop-color');if(map.stops[c])el.setAttribute('stop-color',map.stops[c]);});
-    svg.querySelectorAll('[fill]').forEach(function(el){var f=el.getAttribute('fill');if(map.fills[f])el.setAttribute('fill',map.fills[f]);});
-    svg.querySelectorAll('[stroke]').forEach(function(el){var s=el.getAttribute('stroke');if(map.strokes[s])el.setAttribute('stroke',map.strokes[s]);});
-  }
-  function swapLogo(dark){var l=document.querySelector('.detail-header-right img');if(l)l.src=dark?'/imec_logo_dark.png':'/imec_logo.png';}
-  if(isDark){applyTheme(TO_DARK);swapLogo(true);}
-  var btn=document.getElementById('imec-page-toggle');
-  if(btn)btn.textContent=isDark?'light':'dark';
-  window.imecTogglePage=function(){
-    isDark=!isDark;
-    localStorage.setItem('site-dark-mode',isDark?'1':'0');
-    document.body.classList.toggle('imec-dark',isDark);
-    applyTheme(isDark?TO_DARK:TO_LIGHT);
-    swapLogo(isDark);
-    var btn=document.getElementById('imec-page-toggle');
-    if(btn)btn.textContent=isDark?'light':'dark';
-  };
-})();
-</script>

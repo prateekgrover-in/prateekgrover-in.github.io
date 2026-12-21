@@ -1,5 +1,5 @@
 ---
-title: "University of Central Florida — Research Intern"
+title: "University of Central Florida, Research Intern"
 date: 2021-12-01
 _build:
   list: never
@@ -22,7 +22,7 @@ features: ["-toc"]
 .detail-section h3 { font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.1em; color: #bbb; margin: 0 0 1.2rem 0; padding-bottom: 0.5rem; border-bottom: 1px dashed #ebebeb; }
 .bullet-list { list-style: none; padding: 0; margin: 0; }
 .bullet-list li { padding: 0.35rem 0 0.35rem 1.2em; position: relative; font-size: 0.93em; line-height: 1.6; color: #333; }
-.bullet-list li::before { content: "—"; position: absolute; left: 0; color: #aaa; }
+.bullet-list li::before { content: "•"; position: absolute; left: 0; color: #aaa; }
 .tech-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .tech-chip { font-size: 0.8em; padding: 0.2rem 0.65rem; border-radius: 3px; background: #232323; color: #fff; font-family: monospace; }
 .back-link { font-size: 0.85em; color: #7e7e7e; text-decoration: none; display: inline-block; margin-bottom: 1.5rem; }
@@ -30,42 +30,9 @@ features: ["-toc"]
 .note-box { background: #f9f9f9; border-left: 3px solid #232323; padding: 0.8rem 1rem; font-size: 0.88em; color: #444; margin: 1.5rem 0; line-height: 1.6; }
 .detail-graphic { margin: 0 0 1.5rem; border-radius: 6px; overflow: hidden; height: 200px; position: relative; }
 .detail-graphic svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-/* ── Dark mode overrides ── */
-body.ucf-dark { background: #111 !important; color: #d0d0d0 !important; }
-body.ucf-dark .article, body.ucf-dark main, body.ucf-dark .container { background: #111 !important; }
-body.ucf-dark .detail-org { color: #f0f0f0 !important; }
-body.ucf-dark .detail-sub { color: #888 !important; }
-body.ucf-dark .detail-role { color: #bbb !important; }
-body.ucf-dark .detail-duration { color: #666 !important; }
-body.ucf-dark .detail-tag { color: #bbb !important; border-color: #555 !important; }
-body.ucf-dark .detail-section h3 { color: #555 !important; border-bottom-color: #2a2a2a !important; }
-body.ucf-dark .bullet-list li { color: #c0c0c0 !important; }
-body.ucf-dark .bullet-list li::before { color: #555 !important; }
-body.ucf-dark .tech-chip { background: #2a2a2a !important; color: #d0d0d0 !important; }
-body.ucf-dark .back-link { color: #666 !important; }
-body.ucf-dark .back-link:hover { color: #ccc !important; }
-body.ucf-dark .note-box { background: #1a1a1a !important; border-left-color: #555 !important; color: #aaa !important; }
-body.ucf-dark .section-label { color: #555 !important; }
-body.ucf-dark h1, body.ucf-dark h2, body.ucf-dark h3, body.ucf-dark h4 { color: #e0e0e0 !important; }
-body.ucf-dark a { color: #aaa !important; }
-body.ucf-dark hr { border-color: #2a2a2a !important; }
-body.ucf-dark .menu { background: #111 !important; box-shadow: none !important; }
-body.ucf-dark .menu a, body.ucf-dark .menu li a { color: #888 !important; background: #111 !important; }
-body.ucf-dark footer, body.ucf-dark .footer { background: #111 !important; border-color: #222 !important; }
-body.ucf-dark .footer a, body.ucf-dark footer a { color: #666 !important; background: #111 !important; }
-body.ucf-dark .footer *, body.ucf-dark footer * { color: #666 !important; }
-body.ucf-dark .single main { background: #111 !important; box-shadow: none !important; }
-body.ucf-dark .single .appendix { background: #111 !important; box-shadow: none !important; }
-body.ucf-dark .article-meta { background: #111 !important; }
-body.ucf-dark .article, body.ucf-dark .container { border-color: #222 !important; }
-/* Theme toggle button */
-#ucf-page-toggle { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 1000; padding: 0.35rem 0.8rem; font-size: 0.78em; font-family: inherit; border-radius: 4px; cursor: pointer; letter-spacing: 0.04em; border: 1px solid rgba(0,0,0,0.18); background: rgba(255,255,255,0.9); color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.12); backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s, border-color 0.2s; }
-body.ucf-dark #ucf-page-toggle { background: rgba(30,30,30,0.92) !important; color: #ccc !important; border-color: rgba(255,255,255,0.15) !important; }
 </style>
 
-<script>if(localStorage.getItem('site-dark-mode')==='1')document.body.classList.add('ucf-dark');</script>
-<button id="ucf-page-toggle" onclick="ucfTogglePage()">dark</button>
-<a class="back-link" href="/work/">← Back to work</a>
+<a class="back-link" href="/#experience">← Back</a>
 
 <div class="detail-header">
   <div class="detail-header-inner">
@@ -73,7 +40,7 @@ body.ucf-dark #ucf-page-toggle { background: rgba(30,30,30,0.92) !important; col
       <div class="detail-org">University of Central Florida</div>
       <div class="detail-sub">Center for Research in Computer Vision (CRCV)</div>
       <div class="detail-role">Research Intern</div>
-      <div class="detail-duration">Dec 2021 – May 2022 &nbsp;·&nbsp; Florida, United States</div>
+      <div class="detail-duration">Dec 2021 – May 2022 &nbsp;·&nbsp; Orlando, United States</div>
     </div>
     <div class="detail-header-right">
       <img src="/ucf_crcv.png" alt="UCF CRCV">
@@ -82,7 +49,7 @@ body.ucf-dark #ucf-page-toggle { background: rgba(30,30,30,0.92) !important; col
 </div>
 
 <div class="note-box">
-Cross-registered with my BITS Pilani bachelor's thesis, <em>Towards an end-to-end solution for object segmentation and tracking in biomedical imaging.</em>.
+This work formed my bachelor's thesis at BITS Pilani, <em>Towards an end-to-end solution for object segmentation and tracking in biomedical imaging</em>.
 </div>
 
 <div class="detail-tags">
@@ -105,7 +72,7 @@ Cross-registered with my BITS Pilani bachelor's thesis, <em>Towards an end-to-en
   <!-- Faint embryo shape -->
   <ellipse cx="86" cy="78" rx="48" ry="40" fill="#dc2626" opacity="0.035"/>
   <ellipse cx="78" cy="72" rx="22" ry="18" fill="#dc2626" opacity="0.025"/>
-  <!-- Segmentation mask patches — outer ring (pink) -->
+  <!-- Segmentation mask patches, outer ring (pink) -->
   <rect x="50" y="42" width="11" height="11" fill="#f472b640" stroke="#f472b6" stroke-width="0.4" opacity="0.5" rx="0.5"><animate attributeName="opacity" values="0.25;0.6;0.25" dur="3s" repeatCount="indefinite"/></rect>
   <rect x="63" y="42" width="11" height="11" fill="#f472b640" stroke="#f472b6" stroke-width="0.4" opacity="0.5" rx="0.5"><animate attributeName="opacity" values="0.25;0.6;0.25" dur="3.3s" repeatCount="indefinite"/></rect>
   <rect x="76" y="42" width="11" height="11" fill="#f472b640" stroke="#f472b6" stroke-width="0.4" opacity="0.5" rx="0.5"><animate attributeName="opacity" values="0.25;0.6;0.25" dur="2.8s" repeatCount="indefinite"/></rect>
@@ -132,7 +99,7 @@ Cross-registered with my BITS Pilani bachelor's thesis, <em>Towards an end-to-en
   <!-- ═══ CENTER: U-NET + VIT ARCHITECTURE (dominant) ═══ -->
   <rect x="175" y="10" width="440" height="130" rx="5" fill="#fafafa" stroke="#f97316" stroke-width="0.7" opacity="0.45"/>
   <text x="185" y="23" fill="#f97316" font-size="7" font-family="monospace" opacity="0.6">U-Net + Vision Transformer</text>
-  <!-- Encoder (orange, left side) — 5 layers getting deeper -->
+  <!-- Encoder (orange, left side): 5 layers getting deeper -->
   <!-- L0: 4 nodes -->
   <circle cx="205" cy="48" r="5" fill="#fafafa" stroke="#f97316" stroke-width="0.9" opacity="0.6"/><circle cx="205" cy="48" r="2" fill="#fb923c" opacity="0.5"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="2s" repeatCount="indefinite"/></circle>
   <circle cx="205" cy="68" r="5" fill="#fafafa" stroke="#f97316" stroke-width="0.9" opacity="0.6"/><circle cx="205" cy="68" r="2" fill="#fb923c" opacity="0.5"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="2.3s" repeatCount="indefinite"/></circle>
@@ -174,7 +141,7 @@ Cross-registered with my BITS Pilani bachelor's thesis, <em>Towards an end-to-en
   <rect x="338" y="96" width="8" height="8" rx="1" fill="#f97316" opacity="0.08" stroke="#f97316" stroke-width="0.2"/>
   <rect x="348" y="96" width="8" height="8" rx="1" fill="#f97316" opacity="0.1" stroke="#f97316" stroke-width="0.2"/>
   <rect x="358" y="96" width="8" height="8" rx="1" fill="#f97316" opacity="0.06" stroke="#f97316" stroke-width="0.2"/>
-  <!-- Decoder (cyan, right side) — mirrors encoder -->
+  <!-- Decoder (cyan, right side): mirrors encoder -->
   <!-- L3: 8 nodes -->
   <circle cx="415" cy="34" r="4" fill="#fafafa" stroke="#06b6d4" stroke-width="0.7" opacity="0.5"/><circle cx="415" cy="34" r="1.5" fill="#22d3ee" opacity="0.35"/>
   <circle cx="415" cy="48" r="4" fill="#fafafa" stroke="#06b6d4" stroke-width="0.7" opacity="0.5"/><circle cx="415" cy="48" r="1.5" fill="#22d3ee" opacity="0.35"/>
@@ -294,44 +261,17 @@ Cross-registered with my BITS Pilani bachelor's thesis, <em>Towards an end-to-en
   <line x1="800" y1="200" x2="800" y2="175" stroke="#f97316" stroke-width="1.5" opacity="0.12"/>
 </svg>
 </div>
-<script>
-(function(){
-  var isDark=localStorage.getItem('site-dark-mode')==='1';
-  var TO_DARK={stops:{'#fdf5f5':'#1c0a0a','#ffffff':'#0a0505'},fills:{'#fafafa':'#0a0505','#999999':'#64748b','#888888':'#94a3b8'},strokes:{}};
-  var TO_LIGHT={stops:{'#1c0a0a':'#fdf5f5','#0a0505':'#ffffff'},fills:{'#0a0505':'#fafafa','#64748b':'#999999','#94a3b8':'#888888'},strokes:{}};
-  function applyTheme(map){
-    var svg=document.querySelector('#ucf-graphic svg');
-    if(!svg)return;
-    svg.querySelectorAll('stop').forEach(function(el){var c=el.getAttribute('stop-color');if(map.stops[c])el.setAttribute('stop-color',map.stops[c]);});
-    svg.querySelectorAll('[fill]').forEach(function(el){var f=el.getAttribute('fill');if(map.fills[f])el.setAttribute('fill',map.fills[f]);});
-    svg.querySelectorAll('[stroke]').forEach(function(el){var s=el.getAttribute('stroke');if(map.strokes[s])el.setAttribute('stroke',map.strokes[s]);});
-  }
-  function swapLogo(dark){var l=document.querySelector('.detail-header-right img');if(l)l.src=dark?'/ucf_crcv_dark.png':'/ucf_crcv.png';}
-  if(isDark){applyTheme(TO_DARK);swapLogo(true);}
-  var btn=document.getElementById('ucf-page-toggle');
-  if(btn)btn.textContent=isDark?'light':'dark';
-  window.ucfTogglePage=function(){
-    isDark=!isDark;
-    localStorage.setItem('site-dark-mode',isDark?'1':'0');
-    document.body.classList.toggle('ucf-dark',isDark);
-    applyTheme(isDark?TO_DARK:TO_LIGHT);
-    swapLogo(isDark);
-    var btn=document.getElementById('ucf-page-toggle');
-    if(btn)btn.textContent=isDark?'light':'dark';
-  };
-})();
-</script>
 
 <div class="detail-section">
 <h3>Context</h3>
-Segmenting cells in 3D volumetric microscopy is a problem where models trained on natural images don't transfer. The data is sparse, the boundaries between touching cells are ambiguous, and annotation is expensive enough that datasets stay small. This project set out to establish what current methods could actually achieve on a new dataset of early-stage mouse embryos, and then to do better than that.
+Segmenting cells in 3D volumetric microscopy is a problem to which models trained on natural images do not transfer. The data is sparse, the boundaries between touching cells are ambiguous, and annotation is expensive enough that datasets remain small. This project set out to establish what current methods could achieve on a new dataset of early-stage mouse embryos, and then to improve upon them.
 </div>
 
 <div class="detail-section">
-<h3>What I did</h3>
+<h3>Contributions</h3>
 <ul class="bullet-list">
   <li>Benchmarked instance segmentation models on a novel 3D dataset of early-stage mouse embryos, establishing baselines the group could build on.</li>
-  <li>Designed a U-Net in PyTorch predicting hybrid contour and distance-map representations rather than binary masks directly — giving the network an explicit signal about where cells separate, which is where segmentation usually fails on densely packed volumes.</li>
+  <li>Designed a U-Net in PyTorch predicting hybrid contour and distance-map representations rather than binary masks directly, giving the network an explicit signal about where cells separate, which is where segmentation typically fails on densely packed volumes.</li>
   <li>Investigated Vision Transformer (ViT) architectures for multi-frame segmentation to capture spatiotemporal context beyond individual time frames.</li>
 </ul>
 </div>
@@ -346,15 +286,12 @@ Nunley H., Shao B., Denberg D., <strong>Grover P.</strong>, Singh J., Avdeeva M.
 </div>
 
 <div class="detail-section">
-<h3>What I took from it</h3>
-<ul class="bullet-list">
-Accuracy held up in early frames and degraded as the embryo grew denser and more occluded. Segmenting each timepoint in isolation throws away exactly the information that resolves those cases — the neighbouring frames. That's what took me toward tracking.
-</ul>
+<h3>Reflections</h3>
+Accuracy remained high in early frames and degraded as the embryo grew denser and more occluded. Segmenting each timepoint in isolation discards precisely the information that resolves these cases: the neighbouring frames. This observation led me towards tracking.
 </div>
 
-
 <div class="detail-section">
-<h3>Tech stack</h3>
+<h3>Technologies</h3>
 <div class="tech-chips">
   <span class="tech-chip">Python</span>
   <span class="tech-chip">PyTorch</span>

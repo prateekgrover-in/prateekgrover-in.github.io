@@ -1,5 +1,5 @@
 ---
-title: "Walmart Global Technology — Software Engineer"
+title: "Walmart Global Tech. India, Software Engineer"
 date: 2021-05-01
 _build:
   list: never
@@ -22,7 +22,7 @@ features: ["-toc"]
 .detail-section h3 { font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.1em; color: #bbb; margin: 0 0 1.2rem 0; padding-bottom: 0.5rem; border-bottom: 1px dashed #ebebeb; }
 .bullet-list { list-style: none; padding: 0; margin: 0; }
 .bullet-list li { padding: 0.35rem 0 0.35rem 1.2em; position: relative; font-size: 0.93em; line-height: 1.6; color: #333; }
-.bullet-list li::before { content: "—"; position: absolute; left: 0; color: #aaa; }
+.bullet-list li::before { content: "•"; position: absolute; left: 0; color: #aaa; }
 .tech-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .tech-chip { font-size: 0.8em; padding: 0.2rem 0.65rem; border-radius: 3px; background: #232323; color: #fff; font-family: monospace; }
 .back-link { font-size: 0.85em; color: #7e7e7e; text-decoration: none; display: inline-block; margin-bottom: 1.5rem; }
@@ -39,57 +39,19 @@ features: ["-toc"]
 .work-items { margin: 0; }
 .work-item { margin: 1rem 0; padding-left: 1rem; border-left: 2px solid #e8e8e8; }
 .work-item-body { font-size: 0.92em; line-height: 1.6; color: #444; margin: 0; }
-/* ── Dark mode ── */
-body.walmart-dark { background: #111 !important; color: #d0d0d0 !important; }
-body.walmart-dark .article, body.walmart-dark main, body.walmart-dark .container { background: #111 !important; }
-body.walmart-dark .single main { background: #111 !important; box-shadow: none !important; }
-body.walmart-dark .single .appendix { background: #111 !important; box-shadow: none !important; }
-body.walmart-dark .menu { background: #111 !important; box-shadow: none !important; }
-body.walmart-dark .menu a, body.walmart-dark .menu li a { color: #888 !important; background: #111 !important; }
-body.walmart-dark footer, body.walmart-dark .footer { background: #111 !important; border-color: #222 !important; }
-body.walmart-dark .footer a, body.walmart-dark footer a { color: #666 !important; background: #111 !important; }
-body.walmart-dark .footer *, body.walmart-dark footer * { color: #666 !important; }
-body.walmart-dark .article-meta { background: #111 !important; }
-body.walmart-dark .detail-org { color: #f0f0f0 !important; }
-body.walmart-dark .detail-sub { color: #888 !important; }
-body.walmart-dark .detail-role { color: #bbb !important; }
-body.walmart-dark .detail-duration { color: #666 !important; }
-body.walmart-dark .detail-tag { color: #bbb !important; border-color: #555 !important; }
-body.walmart-dark .detail-section h3 { color: #555 !important; border-bottom-color: #2a2a2a !important; }
-body.walmart-dark .bullet-list li { color: #c0c0c0 !important; }
-body.walmart-dark .bullet-list li::before { color: #555 !important; }
-body.walmart-dark .tech-chip { background: #2a2a2a !important; color: #d0d0d0 !important; }
-body.walmart-dark .back-link { color: #666 !important; }
-body.walmart-dark .back-link:hover { color: #ccc !important; }
-body.walmart-dark .note-box { background: #1a1a1a !important; border-left-color: #555 !important; color: #aaa !important; }
-body.walmart-dark h1, body.walmart-dark h2, body.walmart-dark h3, body.walmart-dark h4 { color: #e0e0e0 !important; }
-body.walmart-dark a { color: #aaa !important; }
-body.walmart-dark hr { border-color: #2a2a2a !important; }
-body.walmart-dark .detail-header-right img { background: #fff !important; }
-body.walmart-dark .context-text { color: #b0b0b0 !important; }
-body.walmart-dark .section-intro { color: #b0b0b0 !important; }
-body.walmart-dark .work-item { border-left-color: #2a2a2a !important; }
-body.walmart-dark .work-item-label { color: #d0d0d0 !important; }
-body.walmart-dark .work-item-body { color: #b0b0b0 !important; }
-body.walmart-dark .role-block { border-color: #2a2a2a !important; }
-body.walmart-dark .role-block-title { color: #d0d0d0 !important; }
-#walmart-page-toggle { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 1000; padding: 0.35rem 0.8rem; font-size: 0.78em; font-family: inherit; border-radius: 4px; cursor: pointer; letter-spacing: 0.04em; border: 1px solid rgba(0,0,0,0.18); background: rgba(255,255,255,0.9); color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.12); backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s, border-color 0.2s; }
-body.walmart-dark #walmart-page-toggle { background: rgba(30,30,30,0.92) !important; color: #ccc !important; border-color: rgba(255,255,255,0.15) !important; }
 </style>
 
-<script>if(localStorage.getItem('site-dark-mode')==='1')document.body.classList.add('walmart-dark');</script>
-<button id="walmart-page-toggle" onclick="walmartTogglePage()">dark</button>
-<a class="back-link" href="/work/">← Back to work</a>
+<a class="back-link" href="/#experience">← Back</a>
 
 <div class="detail-header">
   <div class="detail-header-inner">
     <div class="detail-header-left">
-      <div class="detail-org">Walmart Global Tech India</div>
+      <div class="detail-org">Walmart Global Tech. India</div>
       <div class="detail-role">Software Engineer</div>
-      <div class="detail-duration">Jul 2022 - Aug 2023 &nbsp;·&nbsp; Bengaluru, India</div>
+      <div class="detail-duration">Jul 2022 – Aug 2023 &nbsp;·&nbsp; Bengaluru, India</div>
     </div>
     <div class="detail-header-right">
-      <img src="/walmart_global_tech.png" alt="Walmart Global Technology">
+      <img src="/walmart_global_tech.png" alt="Walmart Global Tech. India">
     </div>
   </div>
 </div>
@@ -253,9 +215,9 @@ body.walmart-dark #walmart-page-toggle { background: rgba(30,30,30,0.92) !import
 
 <div class="detail-section">
 <h3>Context</h3>
-<p class="context-text">Sam's Club, a Walmart division, runs a supply chain spanning domestic trucking and international ocean freight. Fulfilment centres depend on real-time shipment tracking to plan labour and allocate docks, so the tracking platform is operationally load-bearing — when it reports a truck in the wrong state, people are staffed against a delivery that isn't coming.</p>
+<p class="context-text">Sam's Club, a Walmart division, operates a supply chain spanning domestic trucking and international ocean freight. Fulfilment centres depend on real-time shipment tracking to plan labour and allocate docks, so the tracking platform is operationally critical: when it reports a truck in the wrong state, staff are scheduled for a delivery that will not arrive.</p>
 <br>
-<p class="context-text">Separately, distribution centres pack orders using automated boxing algorithms — greedy, brute force, and volume-ordered variants — chosen case by case. Which strategy wins depends on what is being packed, and that varies by centre.</p>
+<p class="context-text">Separately, distribution centres pack orders using automated boxing algorithms (greedy, brute-force, and volume-ordered variants), selected case by case. Which strategy performs best depends on what is being packed, and this varies by centre.</p>
 </div>
 
 <div class="detail-section">
@@ -263,32 +225,32 @@ body.walmart-dark #walmart-page-toggle { background: rgba(30,30,30,0.92) !import
 <div class="role-split">
   <div class="role-block">
     <div class="role-block-title">Software Engineer</div>
-    <div class="role-block-date">July 2022 – August 2023</div>
-    Supply chain shipment tracking platform.
+    <div class="role-block-date">Jul 2022 – Aug 2023</div>
+    Worked on the supply chain shipment tracking platform.
   </div>
   <div class="role-block">
     <div class="role-block-title">Software Engineering Intern</div>
-    <div class="role-block-date">May 2021 – July 2021</div>
-    Boxing algorithm optimisation for distribution centers.
+    <div class="role-block-date">May 2021 – Jul 2021</div>
+    Worked on boxing algorithm optimisation for distribution centres.
   </div>
 </div>
 </div>
 
 <div class="detail-section">
 <h3>Shipment Tracking Platform</h3>
-<p class="section-intro">Joined a team of ten owning Sam's Club's core tracking platform (Java/Spring Boot, MySQL, Kafka), and progressively took ownership of testing, event pipeline reliability, production monitoring, and a greenfield ocean freight initiative.</p>
+<p class="section-intro">Joined a team of ten responsible for Sam's Club's core tracking platform (Java/Spring Boot, MySQL, Kafka), and progressively took ownership of testing, event pipeline reliability, production monitoring, and a greenfield ocean freight initiative.</p>
 <div class="work-items">
 <div class="work-item">
-    <p class="work-item-body"><b>Backend development and production support</b>: Built REST endpoints in Java/Spring Boot as the platform split from a single service into several dedicated ones. Set up XMatters alerting for geotagging failures, handled vulnerability remediation through Snyk and SonarQube, and ran live production investigations alongside fulfilment centre operations staff.</p>
+    <p class="work-item-body"><b>Backend development and production support</b>: Built REST endpoints in Java/Spring Boot as the platform was split from a single service into several dedicated services. Set up XMatters alerting for geotagging failures, handled vulnerability remediation through Snyk and SonarQube, and ran live production investigations alongside fulfilment centre operations staff.</p>
   </div>
   <div class="work-item">
-    <p class="work-item-body"><b>Integration testing rollout</b>: Introduced the Karate framework across every team repository as a merge-blocking CI step, with four to five cases per endpoint. Presented the rollout to the wider organisation in a recorded sprint demo.</p>
+    <p class="work-item-body"><b>Integration testing rollout</b>: Introduced the Karate framework across every team repository as a merge-blocking CI step, with four to five test cases per endpoint. Presented the rollout to the wider organisation in a recorded sprint demo.</p>
   </div>
   <div class="work-item">
-    <p class="work-item-body"><b>Kafka event deduplication</b>: Truck state events arrived duplicated and sometimes contradictory. Built a Redis-backed deduplication layer suppressing repeats within a rolling window, with retry logic for failed writes.</p>
+    <p class="work-item-body"><b>Kafka event deduplication</b>: Truck state events arrived duplicated and were sometimes contradictory. Built a Redis-backed deduplication layer that suppressed repeated events within a rolling window, with retry logic for failed writes.</p>
   </div>
   <div class="work-item">
-    <p class="work-item-body"><b>Ocean freight tracking</b>: Sole engineer extending the platform to international shipping — scoping the partner integration, defining the MySQL schema, and designing the target architecture. Analysing the partner's ETA model in Databricks showed a systematic bias near ports, which led to a more accurate model built on historical route data.</p>
+    <p class="work-item-body"><b>Ocean freight tracking</b>: Served as the sole engineer extending the platform to international shipping, responsible for scoping the partner integration, defining the MySQL schema, and designing the target architecture. An analysis of the partner's ETA model in Databricks revealed a systematic bias near ports, which led to a more accurate model built on historical route data.</p>
   </div>
   </div>
 </div>
@@ -298,23 +260,23 @@ body.walmart-dark #walmart-page-toggle { background: rgba(30,30,30,0.92) !import
 <h3>Boxing Algorithm Optimisation</h3>
 <div class="work-items">
 <div class="work-item">
-    <p class="work-item-body"><b>Benchmarking and analysis</b>: Compared Sam's Club's FASTr algorithm against alternatives used elsewhere in Walmart — a volume-based approach and an extreme-points heuristic — on execution time, volume utilisation, CPU, and heap. Analysis of real production orders in Python showed item size distributions varied substantially between distribution centres, and that no single algorithm was best everywhere.</p>
+    <p class="work-item-body"><b>Benchmarking and analysis</b>: Compared Sam's Club's FASTr algorithm against alternatives used elsewhere in Walmart (a volume-based approach and an extreme-points heuristic) on execution time, volume utilisation, CPU, and heap. Analysis of real production orders in Python showed item size distributions varied substantially between distribution centres, and that no single algorithm performed best at every centre.</p>
   </div>
   <div class="work-item">
-    <p class="work-item-body"><b>Improved routing</b>: Built an alternative decision tree routing orders to packing algorithms based on item characteristics, and simulated the full production order set against both trees — a roughly 5% gain in volume utilisation. Presented the findings to the staff engineer and engineering manager.</p>
+    <p class="work-item-body"><b>Improved routing</b>: Built an alternative decision tree that routes orders to packing algorithms based on item characteristics, and simulated the full production order set against both trees, which showed an improvement of approximately 5% in volume utilisation. Presented the findings to the staff engineer and the engineering manager.</p>
   </div>
 </div>
 </div>
 
 <div class="detail-section">
-<h3>What I took from it</h3>
-<p class="context-text">The bin-packing work started as a search for a better algorithm and ended somewhere else. No single strategy won everywhere, because the item size distributions differed enough between distribution centres that the right choice was a property of the centre rather than of the algorithm. The gain came from routing to the existing options well, not from replacing them.</p>
+<h3>Reflections</h3>
+<p class="context-text">The bin-packing work began as a search for a better algorithm but reached a different conclusion. No single strategy performed best at every centre, because the item size distributions differed enough between distribution centres that the appropriate choice was a property of the centre rather than of the algorithm. The improvement came from routing orders effectively among the existing options, not from replacing them.</p>
 <br>
-<p class="context-text">The tracking platform taught the operational half of that. Duplicate and contradictory truck events were not an edge case to be tidied up later — they were what the system actually received, and building for them was most of the work.</p>
+<p class="context-text">The tracking platform provided the operational counterpart to this lesson. Duplicate and contradictory truck events were not an edge case to be addressed later; they constituted what the system received in practice, and designing for them accounted for most of the work.</p>
 </div>
 
 <div class="detail-section">
-<h3>Tech stack</h3>
+<h3>Technologies</h3>
 <div class="tech-chips">
   <span class="tech-chip">Java</span>
   <span class="tech-chip">Spring Boot</span>
@@ -332,28 +294,3 @@ body.walmart-dark #walmart-page-toggle { background: rgba(30,30,30,0.92) !import
   <span class="tech-chip">Bin Packing (FFD, BFD, eGLS, GBP)</span>
 </div>
 </div>
-<script>
-(function(){
-  var isDark=localStorage.getItem('site-dark-mode')==='1';
-  var TO_DARK={stops:{'#eff6ff':'#0c1a30','#ffffff':'#050e1c'},fills:{'#eff6ff':'#0c1a30','#e8f2ff':'#0a101e','#f0f5ff':'#0f172a','#b8d0e8':'#1e3a5f','#4b5563':'#64748b','#374151':'#94a3b8','#6b7280':'#475569'},strokes:{'#9ab8d8':'#1e3a5f','#8899aa':'#475569'}};
-  var TO_LIGHT={stops:{'#0c1a30':'#eff6ff','#050e1c':'#ffffff'},fills:{'#0c1a30':'#eff6ff','#0a101e':'#e8f2ff','#0f172a':'#f0f5ff','#1e3a5f':'#b8d0e8','#64748b':'#4b5563','#94a3b8':'#374151','#475569':'#6b7280'},strokes:{'#1e3a5f':'#9ab8d8','#475569':'#8899aa'}};
-  function applyTheme(map){
-    var svg=document.querySelector('#walmart-graphic svg');
-    if(!svg)return;
-    svg.querySelectorAll('stop').forEach(function(el){var c=el.getAttribute('stop-color');if(map.stops[c])el.setAttribute('stop-color',map.stops[c]);});
-    svg.querySelectorAll('[fill]').forEach(function(el){var f=el.getAttribute('fill');if(map.fills[f])el.setAttribute('fill',map.fills[f]);});
-    svg.querySelectorAll('[stroke]').forEach(function(el){var s=el.getAttribute('stroke');if(map.strokes[s])el.setAttribute('stroke',map.strokes[s]);});
-  }
-  if(isDark)applyTheme(TO_DARK);
-  var btn=document.getElementById('walmart-page-toggle');
-  if(btn)btn.textContent=isDark?'light':'dark';
-  window.walmartTogglePage=function(){
-    isDark=!isDark;
-    localStorage.setItem('site-dark-mode',isDark?'1':'0');
-    document.body.classList.toggle('walmart-dark',isDark);
-    applyTheme(isDark?TO_DARK:TO_LIGHT);
-    var btn=document.getElementById('walmart-page-toggle');
-    if(btn)btn.textContent=isDark?'light':'dark';
-  };
-})();
-</script>

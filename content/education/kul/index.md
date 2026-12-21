@@ -1,6 +1,7 @@
 ---
-title: "KU Leuven — M.Sc. Computer Science"
+title: "KU Leuven, M. Eng. Computer Science"
 date: 2023-09-01
+aliases: ["/work/kul/"]
 _build:
   list: never
 features: ["-toc"]
@@ -22,7 +23,7 @@ features: ["-toc"]
 .detail-section h3 { font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.1em; color: #bbb; margin: 0 0 1.2rem 0; padding-bottom: 0.5rem; border-bottom: 1px dashed #ebebeb; }
 .bullet-list { list-style: none; padding: 0; margin: 0; }
 .bullet-list li { padding: 0.35rem 0 0.35rem 1.2em; position: relative; font-size: 0.93em; line-height: 1.6; color: #333; }
-.bullet-list li::before { content: "—"; position: absolute; left: 0; color: #aaa; }
+.bullet-list li::before { content: "•"; position: absolute; left: 0; color: #aaa; }
 .tech-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .tech-chip { font-size: 0.8em; padding: 0.2rem 0.65rem; border-radius: 3px; background: #232323; color: #fff; font-family: monospace; }
 .back-link { font-size: 0.85em; color: #7e7e7e; text-decoration: none; display: inline-block; margin-bottom: 1.5rem; }
@@ -33,56 +34,23 @@ features: ["-toc"]
 .course-item { font-size: 0.9em; color: #333; padding: 0.25rem 0; border-bottom: 1px solid #f0f0f0; }
 .detail-graphic { margin: 0 0 1.5rem; border-radius: 6px; overflow: hidden; height: 200px; position: relative; }
 .detail-graphic svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-/* ── Dark mode ── */
-body.kul-dark { background: #111 !important; color: #d0d0d0 !important; }
-body.kul-dark .article, body.kul-dark main, body.kul-dark .container { background: #111 !important; }
-body.kul-dark .single main { background: #111 !important; box-shadow: none !important; }
-body.kul-dark .single .appendix { background: #111 !important; box-shadow: none !important; }
-body.kul-dark .menu { background: #111 !important; box-shadow: none !important; }
-body.kul-dark .menu a, body.kul-dark .menu li a { color: #888 !important; background: #111 !important; }
-body.kul-dark footer, body.kul-dark .footer { background: #111 !important; border-color: #222 !important; }
-body.kul-dark .footer a, body.kul-dark footer a { color: #666 !important; background: #111 !important; }
-body.kul-dark .footer *, body.kul-dark footer * { color: #666 !important; }
-body.kul-dark .article-meta { background: #111 !important; }
-body.kul-dark .detail-org { color: #f0f0f0 !important; }
-body.kul-dark .detail-sub { color: #888 !important; }
-body.kul-dark .detail-role { color: #bbb !important; }
-body.kul-dark .detail-duration { color: #666 !important; }
-body.kul-dark .detail-tag { color: #bbb !important; border-color: #555 !important; }
-body.kul-dark .detail-section h3 { color: #555 !important; border-bottom-color: #2a2a2a !important; }
-body.kul-dark .bullet-list li { color: #c0c0c0 !important; }
-body.kul-dark .bullet-list li::before { color: #555 !important; }
-body.kul-dark .tech-chip { background: #2a2a2a !important; color: #d0d0d0 !important; }
-body.kul-dark .back-link { color: #666 !important; }
-body.kul-dark .back-link:hover { color: #ccc !important; }
-body.kul-dark .note-box { background: #1a1a1a !important; border-left-color: #555 !important; color: #aaa !important; }
-body.kul-dark .course-item { color: #bbb !important; border-bottom-color: #2a2a2a !important; }
-body.kul-dark h1, body.kul-dark h2, body.kul-dark h3, body.kul-dark h4 { color: #e0e0e0 !important; }
-body.kul-dark a { color: #aaa !important; }
-body.kul-dark hr { border-color: #2a2a2a !important; }
-body.kul-dark .detail-header-right img { background: #fff !important; }
-#kul-page-toggle { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 1000; padding: 0.35rem 0.8rem; font-size: 0.78em; font-family: inherit; border-radius: 4px; cursor: pointer; letter-spacing: 0.04em; border: 1px solid rgba(0,0,0,0.18); background: rgba(255,255,255,0.9); color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.12); backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s, border-color 0.2s; }
-body.kul-dark #kul-page-toggle { background: rgba(30,30,30,0.92) !important; color: #ccc !important; border-color: rgba(255,255,255,0.15) !important; }
 </style>
 
-<script>if(localStorage.getItem('site-dark-mode')==='1')document.body.classList.add('kul-dark');</script>
-<button id="kul-page-toggle" onclick="kulTogglePage()">dark</button>
-<a class="back-link" href="/work/">← Back to work</a>
+<a class="back-link" href="/#education">← Back</a>
 
 <div class="detail-header">
   <div class="detail-header-inner">
     <div class="detail-header-left">
       <div class="detail-org">Master's degree</div>
-      <div class="detail-role">M. Eng. Computer Science (Specialisation in Artificial Intelligence)
+      <div class="detail-role">M. Eng. Computer Science (Specialisation in Artificial Intelligence)</div>
       <div class="detail-sub">Katholieke Universiteit Leuven · Faculty of Engineering Science</div>
-      <div class="detail-duration">Sep 2023 – June 2026 &nbsp;·&nbsp; Leuven, Belgium</div>
+      <div class="detail-duration">Sep 2023 – Jul 2026 &nbsp;·&nbsp; Leuven, Belgium</div>
     </div>
     <div class="detail-header-right">
       <img src="/kul.png" alt="KU Leuven">
     </div>
   </div>
 </div>
-
 
 <div class="detail-graphic" id="kul-graphic">
 <svg viewBox="0 0 800 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
@@ -320,11 +288,13 @@ body.kul-dark #kul-page-toggle { background: rgba(30,30,30,0.92) !important; col
 
 <div class="detail-section">
 <h3>About</h3>
-KU Leuven is one of Europe's oldest research universities and among its strongest in computer science. The Computer Science master's with an AI specialisation runs from theoretical foundations through to systems engineering, with substantial weight on research — most of my second year went into the thesis rather than coursework. My strongest results were in the applied subjects, particularly computer vision and the AI seminar track.
+<a href="https://www.kuleuven.be/english/">Katholieke Universiteit Leuven</a> is a public research university in Leuven, Belgium.
+<br><br>
+The programme spans theoretical foundations through to systems engineering and places substantial weight on research; most of my second year was devoted to the thesis rather than coursework. My strongest results were in the applied subjects, particularly computer vision and the AI seminar track.
 </div>
 
 <div class="note-box">
-Thesis: Cross-registered with my imec Life Sciences internship, <em>A deep learning powered platform for multimodal analysis of cellular dynamics</em>.
+Master's thesis: <em>A deep learning powered platform for multimodal analysis of cellular dynamics</em>, cross-registered with my internship at imec Life Sciences.
 </div>
 
 <div class="detail-section">
@@ -341,13 +311,12 @@ Thesis: Cross-registered with my imec Life Sciences internship, <em>A deep learn
 </div>
 </div>
 
-
 <div class="detail-section">
 <h3>Research &amp; Work during degree</h3>
 <ul class="bullet-list">
-  <li><a href="/work/atlas-copco/">Atlas Copco — Platform &amp; DevOps Engineer</a> (Oct 2025 – Present): cloud observability, Kubernetes, and infrastructure engineering, alongside the final year of the degree.</li>
-  <li><a href="/work/imec/">imec Life Sciences — ML Research Intern</a> (Oct 2024 – Jun 2025): the thesis project — deep learning and multimodal sensing for cellular analysis.</li>
-  <li><a href="/work/nokia/">Nokia Bell Labs — Software Engineering Intern</a> (Jul–Aug 2024): intent-driven microservices and topology inference for broadband networks.</li>
+  <li>Worked as a Platform &amp; DevOps Engineer at <a href="/work/atlas-copco/">Atlas Copco</a> (Oct 2025 – Sep 2026), building cloud observability, Kubernetes clusters, and GitOps delivery pipelines.</li>
+  <li>Completed my master's thesis as a Machine Learning Research Intern at <a href="/work/imec/">imec Life Sciences</a> (Oct 2024 – Jun 2025), applying deep learning and multimodal sensing to cellular analysis.</li>
+  <li>Joined <a href="/work/nokia/">Nokia Bell Labs</a> as a Software Engineering Intern (Jul–Aug 2024), building intent-driven microservices and inferring the topology of broadband networks.</li>
 </ul>
 </div>
 
@@ -365,29 +334,3 @@ Thesis: Cross-registered with my imec Life Sciences internship, <em>A deep learn
   <span class="tech-chip">Software Architecture</span>
 </div>
 </div>
-
-<script>
-(function(){
-  var isDark=localStorage.getItem('site-dark-mode')==='1';
-  var TO_DARK={stops:{'#eef2ff':'#0f172a','#ffffff':'#020617'},fills:{'#f4f6ff':'#0f172a','#edf0ff':'#0a0f1e','#dde4f0':'#1e293b','#374151':'#94a3b8','#4b5563':'#64748b','#6b7280':'#475569'},strokes:{'#c8d4e8':'#1e293b','#b8c8d8':'#334155'}};
-  var TO_LIGHT={stops:{'#0f172a':'#eef2ff','#020617':'#ffffff'},fills:{'#0f172a':'#f4f6ff','#0a0f1e':'#edf0ff','#1e293b':'#dde4f0','#94a3b8':'#374151','#64748b':'#4b5563','#475569':'#6b7280'},strokes:{'#1e293b':'#c8d4e8','#334155':'#b8c8d8'}};
-  function applyTheme(map){
-    var svg=document.querySelector('#kul-graphic svg');
-    if(!svg)return;
-    svg.querySelectorAll('stop').forEach(function(el){var c=el.getAttribute('stop-color');if(map.stops[c])el.setAttribute('stop-color',map.stops[c]);});
-    svg.querySelectorAll('[fill]').forEach(function(el){var f=el.getAttribute('fill');if(map.fills[f])el.setAttribute('fill',map.fills[f]);});
-    svg.querySelectorAll('[stroke]').forEach(function(el){var s=el.getAttribute('stroke');if(map.strokes[s])el.setAttribute('stroke',map.strokes[s]);});
-  }
-  if(isDark)applyTheme(TO_DARK);
-  var btn=document.getElementById('kul-page-toggle');
-  if(btn)btn.textContent=isDark?'light':'dark';
-  window.kulTogglePage=function(){
-    isDark=!isDark;
-    localStorage.setItem('site-dark-mode',isDark?'1':'0');
-    document.body.classList.toggle('kul-dark',isDark);
-    applyTheme(isDark?TO_DARK:TO_LIGHT);
-    var btn=document.getElementById('kul-page-toggle');
-    if(btn)btn.textContent=isDark?'light':'dark';
-  };
-})();
-</script>

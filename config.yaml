@@ -13,12 +13,16 @@ permalinks:
 outputs:
   home: [html, rss, json]
 
+# no tag/category taxonomy pages
+taxonomies: {}
+disableKinds: ["taxonomy", "term"]
+
 
 # some menu items were added via the `menu` option in YAML in posts
 menu:
   header:
     - name: work
-      url: "/work"
+      url: "/#experience"
       weight: 1
     # - name: research
     #   url: "/research"
@@ -33,27 +37,17 @@ menu:
     #   url: "/misc"
     #   weight: 5
   footer:
-    - name: Categories
-      url: "/categories/"
-      weight: 2
-      pre: "optional"
-    - name: Tags
-      url: "/tags/"
-      weight: 3
-      pre: "optional"
     - name: Back to top
       url: "#"
 
 params:
   homePosts: 0
   mainSections: 
-  editLink: "https://github.com/yihui/hugo-prose/edit/master/exampleSite/content/"
   authorDelimiter: " / "
   pageFeatures: [+sidenotes]
-  description: >
-    A website built through Hugo and blogdown with the hugo-prose theme.
+  description: "Prateek Grover is a University Assistant at the Clinical Research Institute for Neurosciences, Johannes Kepler University Linz, working on adaptive, data-driven MRI scanning."
   footer: >
-    &copy; Prateek Grover 2025
+    &copy; Prateek Grover 2027
   license: >
     Text and figures are licensed under [Creative Commons Attribution CC BY
     4.0](https://creativecommons.org/licenses/by/4.0/). The source code is
